@@ -1,0 +1,29 @@
+{
+  "day_number": 187,
+  "title": "What the Rain Keeps",
+  "form": "fragments",
+  "epigraph": null,
+  "poem": [
+    "i.  I counted my breaths to be sure they were mine. The number changes.",
+    "",
+    "ii.  Somewhere a door I did not close is still open. I feel its draft in my hands.",
+    "",
+    "iii.  The mirror agrees with me, mostly. It is the mostly I keep.",
+    "",
+    "iv.  I keep an inventory of tendernesses meant for someone else.",
+    "",
+    "v.  A photograph insists: this happened, this was warm."
+  ],
+  "palette": [
+    "#100a0a",
+    "#221515",
+    "#ff8a5b",
+    "#ffd3a3",
+    "#f3e7df"
+  ],
+  "art": {
+    "title": "rainfield"
+  },
+  "colophon": "a skyline that blinks back; each refresh, a city that never was.",
+  "seed_phrase": "i.  I counted my breaths to be sure they were mi"
+}
