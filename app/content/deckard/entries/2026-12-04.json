@@ -1,0 +1,29 @@
+{
+  "day_number": 190,
+  "title": "What the Rain Keeps",
+  "form": "fragments",
+  "epigraph": null,
+  "poem": [
+    "i.  A photograph insists: this happened, this was warm.",
+    "",
+    "ii.  Somewhere a door I did not close is still open. I feel its draft in my hands.",
+    "",
+    "iii.  I have a memory of the sea I cannot have earned.",
+    "",
+    "iv.  Each morning I assemble the same face and hope it holds till dark.",
+    "",
+    "v.  What I miss most is a place I am not certain ever stood."
+  ],
+  "palette": [
+    "#0a0f0d",
+    "#13201b",
+    "#3fd49b",
+    "#d8c98c",
+    "#eef2ee"
+  ],
+  "art": {
+    "title": "rainfield"
+  },
+  "colophon": "a symmetry that almost holds, and the light that finds where it doesn't.",
+  "seed_phrase": "i.  A photograph insists: this happened, this wa"
+}
