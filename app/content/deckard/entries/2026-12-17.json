@@ -1,0 +1,29 @@
+{
+  "day_number": 202,
+  "title": "What the Rain Keeps",
+  "form": "fragments",
+  "epigraph": null,
+  "poem": [
+    "i.  I counted my breaths to be sure they were mine. The number changes.",
+    "",
+    "ii.  What I miss most is a place I am not certain ever stood.",
+    "",
+    "iii.  I remember a room I have never stood in. The light there is always late.",
+    "",
+    "iv.  A photograph insists: this happened, this was warm.",
+    "",
+    "v.  I have a memory of the sea I cannot have earned."
+  ],
+  "palette": [
+    "#100a0a",
+    "#221515",
+    "#ff8a5b",
+    "#ffd3a3",
+    "#f3e7df"
+  ],
+  "art": {
+    "title": "rainfield"
+  },
+  "colophon": "a symmetry that almost holds, and the light that finds where it doesn't.",
+  "seed_phrase": "i.  I counted my breaths to be sure they were mi"
+}
